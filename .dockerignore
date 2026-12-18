@@ -1,0 +1,6 @@
+.git
+.venv
+__pycache__
+*.py[cod]
+char.txt
+WhatsApp Chat*.txt.streamlit/secrets.toml
